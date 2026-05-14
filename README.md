@@ -2,6 +2,8 @@
 
 要件は [docs/requirements-slack-lite.md](docs/requirements-slack-lite.md) を正とします。
 
+**リポジトリ**: https://github.com/Bippa123/slack-lite-chat
+
 ## 構成
 
 - **server** — Express + SQLite（better-sqlite3）+ WebSocket（`ws`）。REST API は `/api` 配下。
@@ -9,8 +11,9 @@
 
 ## 必要環境
 
-- Node.js 20 以上推奨
+- Node.js 20 以上推奨（`npm` が PATH に通っていること）
 - npm 10 以上
+- Windows で `better-sqlite3` をビルドする場合、Visual Studio の「C++ によるデスクトップ開発」ワークロード（または Build Tools）が必要なことがあります。
 
 ## 開発
 
